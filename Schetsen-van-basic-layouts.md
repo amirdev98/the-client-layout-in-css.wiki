@@ -19,3 +19,12 @@ Layout6
 <img width="628" alt="Screenshot_20221026_131440" src="https://user-images.githubusercontent.com/81859699/198036346-4de9bddf-b520-442f-b9f1-2adfb78d1c64.png">
 
 Layout7
+
+<img width="569" alt="Screenshot_20221026_131448" src="https://user-images.githubusercontent.com/81859699/198036740-fb535092-efe8-4dc7-89a7-eb0a013414b6.png">
+
+Layout8
+<img width="583" alt="Screenshot_20221026_131458" src="https://user-images.githubusercontent.com/81859699/198036813-aa17d557-7955-4ec9-8650-3ddd1c29911a.png">
+ 
+Layout9
+
+<img width="651" alt="Screenshot_20221026_131508" src="https://user-images.githubusercontent.com/81859699/198036925-2841461c-304d-4edc-8ef2-50f16b14e225.png">
