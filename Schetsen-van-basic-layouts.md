@@ -1,28 +1,5 @@
-# Layout 1
+Tijdens de ontwerp fase heb ik Lunacy gebruikt om te bepalen waar ik mijn rows en columns zou gaan plaatsen.
 
 
-# Layout 2
-
-
-# Layout 3
-
-
-
-# Layout 4
-
-
-
-# Layout 5
-
-Layout6
-
-
-# Layout7
-
-
-
-# Layout 8
-
- 
-# Layout9
+![Screenshot_20221027_124011](https://user-images.githubusercontent.com/81859699/198263956-c5cf656f-99ef-4953-a48e-4b628df2c5e5.png)
 
